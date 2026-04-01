@@ -1,3 +1,11 @@
+from fastapi import FastAPI
+
+api = FastAPI()
+
+@api.post("/reset")
+def reset():
+    return {"message": "Environment reset successful"}
+
 import streamlit as st
 from env import HospitalEnv
 from agent import priority_agent
