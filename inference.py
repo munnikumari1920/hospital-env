@@ -1,4 +1,3 @@
 def run(input_data=None):
-    return {
-        "message": "Inference working"
-    }
+        return { "message": "Inference working"}
+    
