@@ -6,4 +6,4 @@ COPY . .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["uvicorn", "app:api", "--host", "0.0.0.0", "--port", "10000"]
+CMD ["uvicorn", "app:api", "--host", "0.0.0.0", "--port", "7860"]
