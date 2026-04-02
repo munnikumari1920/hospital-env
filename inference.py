@@ -1,11 +1,4 @@
-from fastapi import FastAPI
-
-app = FastAPI()
-
-@app.get("/")
-def home():
-    return {"message": "API is running"}
-
-@app.post("/")
-def run():
-    return {"message": "Inference working"}
+def run(input_data=None):
+    return {
+        "message": "Inference working"
+    }
